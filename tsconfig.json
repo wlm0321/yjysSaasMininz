@@ -1,0 +1,17 @@
+{
+  "extends": "@vue/tsconfig/tsconfig.json",
+    "exclude": [
+    "src/tenxun/qqmap-wx-jssdk.js"
+  ],
+  "compilerOptions": {
+    "sourceMap": true,
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["./src/*"],
+      "@vant/weapp/*": ["/node_modules/@vant/weapp/dist/*"]
+    },
+    "lib": ["esnext", "dom"],
+    "types": ["@dcloudio/types","node"]
+  },
+  "include": ["src/**/*.ts", "src/**/*.d.ts", "src/**/*.tsx", "src/**/*.vue"]
+}
